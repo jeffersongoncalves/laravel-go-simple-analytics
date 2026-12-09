@@ -2,6 +2,10 @@
 
 # Laravel Go Simple Analytics
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-simple-analytics?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-simple-analytics/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-simple-analytics/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-simple-analytics/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-simple-analytics?style=flat-square)](LICENSE.md)
+
 [Simple Analytics script](https://www.simpleanalytics.com) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics). The settings live in the same `settings` rows (group `simple_analytics`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
